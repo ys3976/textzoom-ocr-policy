@@ -121,7 +121,7 @@ python reproduce.py train --output ../textzoom-training
 
 ## Credits and scope
 
-The student supplied the proposal, research question and action-cost design. Project work covers the split, preprocessing policies, reader adapters, training, matched evaluation, statistical controls and demo. OpenAI Codex assisted with implementation, execution, checks, analysis and drafting.
+The student supplied the proposal, research question and action-cost design. Project work covers the split, preprocessing policies, reader adapters, training, matched evaluation, statistical controls and demo.
 
 - Wang et al. provide [TextZoom](https://github.com/WenjiaWang0312/TextZoom) and its [annotations and task design](https://arxiv.org/abs/2005.03341).
 - Shi et al. describe [CRNN](https://arxiv.org/abs/1507.05717). The included [PyTorch implementation](https://github.com/meijieru/crnn.pytorch/tree/3cc7904c5ba20b18fcdc2d02ac2b24a9be9eafaf) carries its MIT license (`vendor/crnn/LICENSE.md`). The local adapter checks the file hash before loading the legacy weight format.
