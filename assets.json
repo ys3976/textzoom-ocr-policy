@@ -1,0 +1,58 @@
+[
+  {
+    "group": "train",
+    "path": "data/textzoom/train1/data.mdb",
+    "url": "https://drive.usercontent.google.com/download?id=1DZe401xdynf72a0d5qisXCl9MXGuUxBw&export=download&confirm=t",
+    "bytes": 88088576,
+    "sha256": "3eeac271f8e124a9ef58fdc84dff48ed2dcf199d101288fbb31196c7f3b4d151"
+  },
+  {
+    "group": "test",
+    "path": "data/textzoom/test/easy/data.mdb",
+    "url": "https://drive.usercontent.google.com/download?id=1PHaoh-VdLBk1NgjsNag21rSpQeJKpurr&export=download&confirm=t",
+    "bytes": 13258752,
+    "sha256": "8e91683611c1e94bf9e20ef3de24273ea0582c6c9b4bd59087da0e71cc993e8e"
+  },
+  {
+    "group": "test",
+    "path": "data/textzoom/test/medium/data.mdb",
+    "url": "https://drive.usercontent.google.com/download?id=1KOAisCLPcw4cuar7d2GHNJQpfYijjcFB&export=download&confirm=t",
+    "bytes": 5758976,
+    "sha256": "09c1c5566d9c5a14b1fc4fcc262f205b890d6cbc0f4c375b9ad25ce1e5bbe736"
+  },
+  {
+    "group": "test",
+    "path": "data/textzoom/test/hard/data.mdb",
+    "url": "https://drive.usercontent.google.com/download?id=1751l97_mFPf0G-C9PeNiVlzNttUrsCUD&export=download&confirm=t",
+    "bytes": 11595776,
+    "sha256": "32c9e51cb1ce63a90fb817bf1b62cfbeb459c705bf600383d089b3035da98b1d"
+  },
+  {
+    "group": "ocr",
+    "path": "vendor/crnn/data/crnn.pth",
+    "url": "https://dl.dropboxusercontent.com/s/dboqjk20qjkpta3/crnn.pth",
+    "bytes": 33351680,
+    "sha256": "f64f53a94741004c8beef9f19d6e0d899d0bf844ee2d945443f7d493474f09a1"
+  },
+  {
+    "group": "ocr",
+    "path": "vendor/crnn/data/demo.png",
+    "url": "https://raw.githubusercontent.com/meijieru/crnn.pytorch/3cc7904c5ba20b18fcdc2d02ac2b24a9be9eafaf/data/demo.png",
+    "bytes": 19154,
+    "sha256": "8de1622a51c62236eab31acc631814e37f20a6a55ec52651faf9037d415a20b3"
+  },
+  {
+    "group": "train",
+    "path": "data/textzoom/train2/data.mdb",
+    "url": "https://drive.usercontent.google.com/download?id=1fXox7wBuWT28mQrVmq0FW1k8aMT4s6tn&export=download&confirm=t",
+    "bytes": 20377600,
+    "sha256": "d92eb5ee2022af0111258905ebd2e3cbcfc76e8e55a85e8c4cfee201d1d8002a"
+  },
+  {
+    "group": "parseq",
+    "path": "backbone_study/weights/parseq-bb5792a6.pt",
+    "url": "https://github.com/baudm/parseq/releases/download/v1.0.0/parseq-bb5792a6.pt",
+    "bytes": 95392675,
+    "sha256": "bb5792a68e367476abca029cbf8699abc805f3d3dc7e57aae45c8ec4f7b7cd00"
+  }
+]

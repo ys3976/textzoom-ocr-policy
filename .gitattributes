@@ -1,0 +1,4 @@
+# Preserve the exact bytes used by the experiment's SHA-256 commitments.
+* -text
+*.pt binary
+*.zip binary
